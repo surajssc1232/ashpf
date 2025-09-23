@@ -229,38 +229,37 @@ export default function Portfolio() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
             <ProjectCard
               title="RV BlazeX Launch"
-              description="Designed the full campaign identity → visuals, look & feel, offline collaterals (brochures, tent cards, launch kits).
-              Created a structured content calendar across social media, offline, and PR touchpoints.
-              Pre-Launch Content
-              Collaborated with a production house for professional video and photoshoots of the product.
-              Built anticipation with teasers and pre-launch assets across channels.
-              Media Relations & PR
-              Partnered with top auto media: Bikedekho, Bikewale, ZigWheels, 91Wheels, PowerDrift."
+              bullets={[
+                "Designed the full campaign identity: visuals, look & feel, and offline collaterals (brochures, tent cards, launch kits).",
+                "Created a structured content calendar across social media, offline, and PR touchpoints.",
+                "Collaborated with a production house for professional video and photoshoots of the product.",
+                "Built anticipation with teasers and pre-launch assets across channels.",
+                "Partnered with leading auto media: BikeDekho, BikeWale, ZigWheels, 91Wheels, and PowerDrift.",
+              ]}
               tags={["Brand Strategy", "Creative Direction", "Campaign Management", "Analytics"]}
               image="/placeholder.svg?height=400&width=600"
             />
             <ProjectCard
               title="Azadi from Petrol"
-              description="Drive festive-season sales and engagement across India for Revolt Motors.
-Ensure high brand visibility and dealer/customer satisfaction with limited budget.
-Your Role / Actions
-End-to-end campaign design: Conceptualized, curated, and executed the campaign across social media, ads, WhatsApp, and other channels.
-Content creation: Teasers, announcement posts, countdowns, FOMO-driven posts, reels, and social media contests.
-Brand film collaboration: Partnered with a studio to produce an Independence Day brand film that reached millions.
-"
+              bullets={[
+                "Led end-to-end campaign design across social, ads, WhatsApp, and owned channels.",
+                "Produced teasers, announcements, countdowns, reels, contests, and FOMO-driven content.",
+                "Collaborated on an Independence Day brand film that reached millions.",
+                "Drove festive-season sales and engagement nationwide with high brand visibility while staying within budget.",
+              ]}
               tags={["Social Media", "Content Strategy", "Influencer Marketing", "Community Building"]}
               image="/placeholder.svg?height=400&width=600"
-           />
+            />
             <ProjectCard
               title="Revolt Festive Dhamaka"
-              description="Drive sales and brand engagement during the festive season.
-Create awareness and excitement across 200+ dealerships and online channels.
-        Maximize ROI with optimized ad spend.
-"
+              bullets={[
+                "Drove sales and brand engagement during the festive season with an integrated online-offline plan.",
+                "Created awareness and excitement across 200+ dealerships and digital channels.",
+                "Maximized ROI through optimized ad spend and targeted creative variations.",
+                "Coordinated assets and toolkits for the dealer network to ensure consistent execution.",
+              ]}
               tags={["Product Marketing", "Digital Advertising", "PR Strategy", "Event Marketing"]}
               image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
             />
           </div>
         </div>
@@ -302,7 +301,7 @@ Create awareness and excitement across 200+ dealerships and online channels.
                   </div>
                   <div>
                     <div className="text-sm text-zinc-500">Email</div>
-                    <div className="font-medium">hello@example.com</div>
+                    <div className="font-medium">aisharajhcs1592@gmail.com</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
@@ -311,7 +310,7 @@ Create awareness and excitement across 200+ dealerships and online channels.
                   </div>
                   <div>
                     <div className="text-sm text-zinc-500">LinkedIn</div>
-                    <div className="font-medium">linkedin.com/in/aisharaj</div>
+                    <div className="font-medium">https://www.linkedin.com/in/aisha-raj-110177136</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
@@ -320,7 +319,7 @@ Create awareness and excitement across 200+ dealerships and online channels.
                   </div>
                   <div>
                     <div className="text-sm text-zinc-500">Instagram</div>
-                    <div className="font-medium">@aisharaj_marketing</div>
+                    <div className="font-medium">https://instagram.com/aishawty._</div>
                   </div>
                 </div>
               </div>

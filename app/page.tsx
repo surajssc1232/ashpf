@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { ArrowRight, Instagram, Linkedin, Mail, Twitter } from "lucide-react"
+import { ToolsSection } from "@/components/tools-section"
 
 import { Button } from "@/components/ui/button"
 import { ProjectCard } from "@/components/project-card"
@@ -56,13 +57,17 @@ export default function Portfolio() {
               </Button>
               <Button
                 variant="outline"
-                className="border-zinc-700 text-zinc-300 hover:text-white hover:border-zinc-500"
+                className="border-zinc-700 text-zinc-300 hover:text-white hover:border-zinc-500 bg-transparent"
               >
                 Contact Me
               </Button>
             </div>
             <div className="flex gap-4 pt-4">
-              <Link href="https://www.instagram.com/aishawty._?igsh=N2MyMTF0ejlodTB2" target="_blank" rel="noopener noreferrer">
+              <Link
+                href="https://www.instagram.com/aishawty._?igsh=N2MyMTF0ejlodTB2"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Button
                   variant="ghost"
                   size="icon"
@@ -124,11 +129,7 @@ export default function Portfolio() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-pink-500/20 blur-xl opacity-70"></div>
               <div className="relative aspect-square rounded-xl overflow-hidden border border-zinc-800">
-                <img
-                  src="/images/aisha.png/?height=600&width=600"
-                  alt="Aisha Raj"
-                  className="w-full h-full object-cover"
-                />
+                <img src="/aisha.jpg/?height=600&width=600" alt="Aisha Raj" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent font-light"></div>
                 <div className="absolute bottom-0 left-0 w-full p-6">
                   <div className="flex items-center gap-2">
@@ -208,6 +209,9 @@ export default function Portfolio() {
           </div>
         </div>
       </section>
+
+      {/* Tools Section */}
+      <ToolsSection />
 
       {/* Marketing Quotes Slider Section */}
       <MarketingQuotesSlider />

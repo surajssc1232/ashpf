@@ -131,7 +131,7 @@ export default function Portfolio() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-pink-500/20 blur-xl opacity-70"></div>
               <div className="relative aspect-square rounded-xl overflow-hidden border border-zinc-800">
-                <img src="/aisha-raj.jpg" alt="Aisha Raj" className="w-full h-full object-cover" />
+                <img src="/aisha.jpg" alt="Aisha Raj" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent font-light"></div>
                 <div className="absolute bottom-0 left-0 w-full p-6">
                   <div className="flex items-center gap-2">
@@ -243,7 +243,7 @@ export default function Portfolio() {
                 "Partnered with leading auto media: BikeDekho, BikeWale, ZigWheels, 91Wheels, and PowerDrift.",
               ]}
               tags={["Brand Strategy", "Creative Direction", "Campaign Management", "Analytics"]}
-              image="/images/campaigns/revolt-blazex.jpg"
+              image="/images/campaigns/blazex.jpg"
             />
             <ProjectCard
               title="Azadi from Petrol"
@@ -254,7 +254,7 @@ export default function Portfolio() {
                 "Drove festive-season sales and engagement nationwide with high brand visibility while staying within budget.",
               ]}
               tags={["Social Media", "Content Strategy", "Influencer Marketing", "Community Building"]}
-              image="/images/campaigns/azadi-from-petrol.jpg"
+              image="/images/campaigns/azadi.jpg"
             />
             <ProjectCard
               title="Revolt Festive Dhamaka"
@@ -265,7 +265,7 @@ export default function Portfolio() {
                 "Coordinated assets and toolkits for the dealer network to ensure consistent execution.",
               ]}
               tags={["Product Marketing", "Digital Advertising", "PR Strategy", "Event Marketing"]}
-              image="/images/campaigns/festive-dhamaka.jpg"
+              image="/images/campaigns/fed.jpeg"
             />
           </div>
         </div>

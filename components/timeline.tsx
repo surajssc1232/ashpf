@@ -9,7 +9,7 @@ const experiences = [
     company: "Revolt Motors",
     period: "2025 - Present",
     description:
-      "Led high-impact national campaigns including RV BlazeX Launch, Azadi From Petrol (Independence Day & Ganesh Chaturthi), and Festive Dhamaka (Navratri–Diwali) – conceptualized, executed, and optimized across social media, ads, WhatsApp, and offline activations.",
+      "Led national campaigns for RV BlazeX, Azadi From Petrol, and Festive Dhamaka, driving bookings, sales, and website visits. Achieved 16,000 bookings in 1 week for RV BlazeX and 1,200 sales in 1 month for Azadi From Petrol. Implemented data-driven ad strategies, optimizing ROI and CAC on Meta and Google Ads. Improved lead generation through REV AI chatbot A/B testing and surveys.",
   },
   {
     title: "Marketing Intern",

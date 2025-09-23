@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowRight, Instagram, Linkedin, Mail, Twitter } from "lucide-react"
+import { Instagram, Linkedin, Mail, Twitter } from "lucide-react"
 import { ToolsSection } from "@/components/tools-section"
 
 import { Button } from "@/components/ui/button"
@@ -49,17 +49,19 @@ export default function Portfolio() {
               measurable results.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
-              <Button className="relative overflow-hidden group bg-gradient-to-r from-purple-500 to-pink-500 border-0">
-                <span className="relative z-10 flex items-center">
-                  View Projects <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </span>
-                <span className="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-500 opacity-0 group-hover:opacity-100 transition-opacity"></span>
-              </Button>
               <Button
+                asChild
                 variant="outline"
                 className="border-zinc-700 text-zinc-300 hover:text-white hover:border-zinc-500 bg-transparent"
               >
-                Contact Me
+                <a href="#contact" aria-label="Jump to contact section">
+                  Contact Me
+                </a>
+              </Button>
+              <Button asChild className="bg-zinc-800 hover:bg-zinc-700 text-white">
+                <a href="/api/resume" aria-label="Download resume">
+                  Download Resume
+                </a>
               </Button>
             </div>
             <div className="flex gap-4 pt-4">
@@ -129,7 +131,7 @@ export default function Portfolio() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-pink-500/20 blur-xl opacity-70"></div>
               <div className="relative aspect-square rounded-xl overflow-hidden border border-zinc-800">
-                <img src="/aisha.jpg/?height=600&width=600" alt="Aisha Raj" className="w-full h-full object-cover" />
+                <img src="/aisha-raj.jpg" alt="Aisha Raj" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent font-light"></div>
                 <div className="absolute bottom-0 left-0 w-full p-6">
                   <div className="flex items-center gap-2">
@@ -177,7 +179,11 @@ export default function Portfolio() {
                 </div>
 
                 <div className="mt-8">
-                  <Button className="bg-zinc-800 hover:bg-zinc-700 text-white">Download Resume</Button>
+                  <Button asChild className="bg-zinc-800 hover:bg-zinc-700 text-white">
+                    <a href="/api/resume" aria-label="Download resume">
+                      Download Resume
+                    </a>
+                  </Button>
                 </div>
               </GlassmorphicCard>
             </div>
@@ -237,7 +243,7 @@ export default function Portfolio() {
                 "Partnered with leading auto media: BikeDekho, BikeWale, ZigWheels, 91Wheels, and PowerDrift.",
               ]}
               tags={["Brand Strategy", "Creative Direction", "Campaign Management", "Analytics"]}
-              image="/placeholder.svg?height=400&width=600"
+              image="/images/campaigns/revolt-blazex.jpg"
             />
             <ProjectCard
               title="Azadi from Petrol"
@@ -248,7 +254,7 @@ export default function Portfolio() {
                 "Drove festive-season sales and engagement nationwide with high brand visibility while staying within budget.",
               ]}
               tags={["Social Media", "Content Strategy", "Influencer Marketing", "Community Building"]}
-              image="/placeholder.svg?height=400&width=600"
+              image="/images/campaigns/azadi-from-petrol.jpg"
             />
             <ProjectCard
               title="Revolt Festive Dhamaka"
@@ -259,7 +265,7 @@ export default function Portfolio() {
                 "Coordinated assets and toolkits for the dealer network to ensure consistent execution.",
               ]}
               tags={["Product Marketing", "Digital Advertising", "PR Strategy", "Event Marketing"]}
-              image="/placeholder.svg?height=400&width=600"
+              image="/images/campaigns/festive-dhamaka.jpg"
             />
           </div>
         </div>

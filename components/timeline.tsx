@@ -9,7 +9,7 @@ const experiences = [
     company: "Revolt Motors",
     period: "2025 - Present",
     description:
-      "Lead brand strategy and marketing campaigns for multiple product lines. Developed integrated marketing strategies that increased brand awareness by 40% and drove 25% revenue growth.",
+      "Led high-impact national campaigns including RV BlazeX Launch, Azadi From Petrol (Independence Day & Ganesh Chaturthi), and Festive Dhamaka (Navratri–Diwali) – conceptualized, executed, and optimized across social media, ads, WhatsApp, and offline activations.",
   },
   {
     title: "Marketing Intern",

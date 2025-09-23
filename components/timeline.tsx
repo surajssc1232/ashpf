@@ -6,7 +6,7 @@ import { useMobile } from "@/hooks/use-mobile"
 const experiences = [
   {
     title: "Brand Marketing Executive",
-    company: "Revolt Motorrs",
+    company: "Revolt Motors",
     period: "2025 - Present",
     description:
       "Lead brand strategy and marketing campaigns for multiple product lines. Developed integrated marketing strategies that increased brand awareness by 40% and drove 25% revenue growth.",
@@ -14,23 +14,23 @@ const experiences = [
   {
     title: "Marketing Intern",
     company: "College Dekho",
-    period: "2019 - 2021",
+    period: "July 2023 - March 2024",
     description:
-      "Managed brand campaigns for diverse clients across various industries. Collaborated with creative teams to develop compelling brand narratives and executed multi-channel marketing strategies.",
+      "Let the social media team in executing performance marketing campaigns and crafting content aligned with brand objectives. Created internal performance reports and contributed to paydad strategy through competitor research and engagement analysis.",
   },
   {
-    title: "Digital Marketing Coordinator",
-    company: "Innovative Brands Co.",
-    period: "2017 - 2019",
+    title: "Social Media Manager",
+    company: "India Khelo Football (IKF) Mumbai",
+    period: "July 2022 - Aug 2022",
     description:
-      "Coordinated digital marketing campaigns and social media strategies. Managed content creation, influencer partnerships, and performance analytics for brand campaigns.",
+      "Managed daily content calenders for instagram and linkedin, focusing on talent scouting and grassroots ball events. Designed social media creatives and edited reels to promote the IKF national talent hunt initiative. Increased engagement by 30% through interactive campaigns and regional video storytelling.",
   },
   {
-    title: "Marketing Intern",
-    company: "Brand Studio",
-    period: "2016 - 2017",
+    title: "Business developement intern",
+    company: "Kredily",
+    period: "Feb 2022 - March 2022",
     description:
-      "Assisted in developing marketing materials and learned brand strategy fundamentals. Supported campaign execution and market research initiatives.",
+      "Handled cold outreach and lead generation across B2B SAAS clients for HR and payroll automation solutions. Maintained CRM dashboards and supported the sales funnel by preparing client breifs and pitch presentations.",
   },
 ]
 

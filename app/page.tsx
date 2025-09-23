@@ -228,49 +228,36 @@ export default function Portfolio() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
             <ProjectCard
-              title="BlazeX"
-              description="Complete brand identity overhaul and launch campaign that increased brand recognition by 60%."
+              title="RV BlazeX Launch"
+              description="Designed the full campaign identity → visuals, look & feel, offline collaterals (brochures, tent cards, launch kits).
+              Created a structured content calendar across social media, offline, and PR touchpoints.
+              Pre-Launch Content
+              Collaborated with a production house for professional video and photoshoots of the product.
+              Built anticipation with teasers and pre-launch assets across channels.
+              Media Relations & PR
+              Partnered with top auto media: Bikedekho, Bikewale, ZigWheels, 91Wheels, PowerDrift."
               tags={["Brand Strategy", "Creative Direction", "Campaign Management", "Analytics"]}
               image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
             />
             <ProjectCard
-              title="Social Media Revolution"
-              description="Comprehensive social media strategy that grew follower base by 300% and engagement by 150%."
+              title="Azadi from Petrol"
+              description="Drive festive-season sales and engagement across India for Revolt Motors.
+Ensure high brand visibility and dealer/customer satisfaction with limited budget.
+Your Role / Actions
+End-to-end campaign design: Conceptualized, curated, and executed the campaign across social media, ads, WhatsApp, and other channels.
+Content creation: Teasers, announcement posts, countdowns, FOMO-driven posts, reels, and social media contests.
+Brand film collaboration: Partnered with a studio to produce an Independence Day brand film that reached millions.
+"
               tags={["Social Media", "Content Strategy", "Influencer Marketing", "Community Building"]}
               image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
-            />
+           />
             <ProjectCard
-              title="Product Launch Campaign"
-              description="Multi-channel product launch campaign that exceeded sales targets by 40% in first quarter."
+              title="Revolt Festive Dhamaka"
+              description="Drive sales and brand engagement during the festive season.
+Create awareness and excitement across 200+ dealerships and online channels.
+        Maximize ROI with optimized ad spend.
+"
               tags={["Product Marketing", "Digital Advertising", "PR Strategy", "Event Marketing"]}
-              image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
-            />
-            <ProjectCard
-              title="Customer Experience Redesign"
-              description="End-to-end customer journey optimization that improved satisfaction scores by 35%."
-              tags={["Customer Experience", "Journey Mapping", "Brand Touchpoints", "Research"]}
-              image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
-            />
-            <ProjectCard
-              title="Content Marketing Hub"
-              description="Strategic content platform that increased organic traffic by 200% and lead generation by 80%."
-              tags={["Content Strategy", "SEO", "Lead Generation", "Brand Storytelling"]}
-              image="/placeholder.svg?height=400&width=600"
-              demoUrl="https://example.com"
-              repoUrl="https://behance.net"
-            />
-            <ProjectCard
-              title="Brand Partnership Campaign"
-              description="Collaborative brand partnership that reached 2M+ audience and generated 25% revenue increase."
-              tags={["Partnership Marketing", "Co-branding", "Campaign Strategy", "Performance Marketing"]}
               image="/placeholder.svg?height=400&width=600"
               demoUrl="https://example.com"
               repoUrl="https://behance.net"

@@ -31,12 +31,9 @@ const tools: Tool[] = [
   { name: "R", caption: "Analytics • Huddles • Integrations", icon: MessageSquare, category: "Analytics" },
   { name: "SQL", caption: "Analytics • Prototyping • Data", icon: PenTool, category: "Data" },
   { name: "Notion", caption: "Wikis • Tasks • Databases", icon: LayoutPanelLeft, category: "Workspace" },
-  { name: "Trello", caption: "Boards • Cards • Power-Ups", icon: CheckSquare, category: "Task Management" },
-  { name: "Asana", caption: "Timelines • Workflows", icon: CalendarClock, category: "Execution" },
+  { name: "Python", caption: "Analytics • Charts • Data", icon: CheckSquare, category: "Data" },
   { name: "GA4", caption: "Attribution • Events • Insights", icon: BarChart2, category: "Analytics" },
-  { name: "HubSpot", caption: "CRM • Automation • Emails", icon: Megaphone, category: "Marketing" },
-  { name: "Mailchimp", caption: "Journeys • Campaigns", icon: Mail, category: "Email" },
-  { name: "Airtable", caption: "Views • Automations", icon: Users2, category: "Ops" },
+  { name: "ChatGPT", caption: "Views • Automations", icon: Users2, category: "Ops" },
 ]
 
 export function ToolsSection() {
